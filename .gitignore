@@ -1,0 +1,10 @@
+# Private data
+*.Development.json
+
+# Auto generated files
+*bin/
+*obj/
+*swagger.json
+
+# In revision files
+*provisional files/
